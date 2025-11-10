@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js"></script>
+    <title>Gerador de Múltiplos</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Gerador de múltiplos</h1>
+        <form action="processa.php" method="post" onsubmit="return validarFormulario()">
+            <label for="numero">Número Base:</label>
+            <input type="text" id="numero" name="numero">
+
+            <label for="limite">Limite Máximo:</label>
+            <input type="text" id="limite" name="limite">
+
+            <button type="submit">Gerar</button>
+        </form>
+    </div>
+</body>
+</html>

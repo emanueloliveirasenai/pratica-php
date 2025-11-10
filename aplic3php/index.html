@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Contador de Números</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Contador de Números</h1>
+
+        <form action="processa.php" method="post" onsubmit="return validarFormulario()">
+            <label for="inicio">Número inicial:</label>
+            <input type="text" id="inicio" name="inicio">
+
+            <label for="fim">Número final:</label>
+            <input type="text" id="fim" name="fim">
+
+            <button type="submit">Contar</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Notas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <form method="post" action="processa.php" onsubmit="return validarFormulario()">
+        <h2>Calculadora de Notas</h2>
+
+        <label for="nota1">Nota 1:</label>
+        <input type="text" id="nota1" name="nota1"><br><br>
+        <label for="nota2">Nota 2:</label>
+        <input type="text" id="nota2" name="nota2"><br><br>
+        <label for="nota3">Nota 3:</label>
+        <input type="text" id="nota3" name="nota3"><br><br>
+        <label for="nota4">Nota 4:</label>
+        <input type="text" id="nota4" name="nota4"><br><br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </form>
+</body>
+</html>

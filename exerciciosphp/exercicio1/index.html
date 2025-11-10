@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js"></script>
+        <title>Formulário de Boas Vindas</title>
+    </head>
+    <body>
+        <form action="processa.php" method="post" onsubmit="return validarFormulario()">
+            <h2>Formulário de Boas Vindas - Exercício 1</h2>
+                
+                <label for="nome">Nome:</label><br> 
+                <input type="text" id="nome" name="nome" placeholder="Insira seu nome aqui">
+
+            <div class="btn-enviar">
+                <button class="btn-enviar" type="submit">Enviar</button>
+            </div>
+        </form>
+    </body>
+</html>
