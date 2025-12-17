@@ -1,0 +1,71 @@
+@startuml CalculadoraUML
+
+' Configurações visuais (opcional)
+skinparam class {
+    BackgroundColor White
+    ArrowColor Black
+    BorderColor Black
+}
+
+' Interface
+interface IOperacao {
+    + setNum1(float $num1) : void
+    + setNum2(float $num2) : void
+    + calcula() : float
+}
+
+' Classe Abstrata
+abstract class Operacoes {
+    # float $num1
+    # float $num2
+    + getNum1() : float
+    + setNum1(float $num1) : void
+    + getNum2() : float
+    + setNum2(float $num2) : void
+    {abstract} + calcula() : float
+}
+
+' Classes Concretas (final)
+final class Soma {
+    + calcula() : float
+}
+
+final class Subtracao {
+    + calcula() : float
+}
+
+final class Multiplicacao {
+    + calcula() : float
+}
+
+final class Divisao {
+    + calcula() : float
+}
+
+' Classe Utilitária (Especial)
+final class Validador {
+    + {static} parse_num($val) : ?float
+}
+
+' Relações
+
+' Herança (Operacoes herda de IOperacao - no PHP, uma classe abstrata implementa uma interface)
+IOperacao <|.. Operacoes
+
+' Herança (Classes concretas herdam de Operacoes)
+Operacoes <|-- Soma
+Operacoes <|-- Subtracao
+Operacoes <|-- Multiplicacao
+Operacoes <|-- Divisao
+
+' Dependência
+' O arquivo processa.php usa todas as classes e a interface para executar a lógica.
+
+Validador ..> processa : <<uses>>
+
+Soma ..> processa : <<instantiates>>
+Subtracao ..> processa : <<instantiates>>
+Multiplicacao ..> processa : <<instantiates>>
+Divisao ..> processa : <<instantiates>>
+
+@enduml
